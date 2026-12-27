@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mathi Live: Ranjith, event host and singer</title>
+<meta name="description" content="Book Ranjith to host your event and sing at it. Weddings, birthdays, college days and office functions, in Tamil.">
+<meta property="og:title" content="Mathi Live: one voice for the whole evening">
+<meta property="og:description" content="Ranjith hosts your event and sings at it. One person, one booking.">
+<meta name="theme-color" content="#0b1a20">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#book">Skip to booking</a>
+<canvas id="scene" aria-hidden="true"></canvas>
+
+<header class="bar">
+  <a class="brand" href="#top" aria-label="Mathi Live, back to top">
+    <svg viewBox="8 5 48 56" aria-hidden="true"><defs><clipPath id="c"><circle cx="32" cy="25" r="17"/></clipPath></defs><g clip-path="url(#c)"><path stroke="currentColor" stroke-width="1.8" d="M4 27 32-1M4 36 41-1M4 45 50-1M8 50 58 0M17 50 60 7M4 23l27 27M4 14l36 36M4 5l45 45M9 1l45 45M18 1l40 40"/><path fill="currentColor" d="M32 8a17 17 0 0 1 0 34c7-4 10-10 10-17S39 12 32 8Z"/></g><circle cx="32" cy="25" r="17" fill="none" stroke="currentColor" stroke-width="2.400"/><path fill="currentColor" d="M24 44h16l-3.400 15h-9.200Z"/></svg>
+    <span>Mathi Live</span>
+  </a>
+  <nav aria-label="Main">
+    <a href="#hear">Hear Ranjith</a>
+    <a href="#offers">What to book</a>
+    <a class="btn small" href="#book">Check a date</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero" data-scene="0">
+    <div class="copy">
+      <h1 class="rise in"><span><i>One voice for</i></span> <span><i>the whole</i></span> <span><i>evening</i></span></h1>
+      <p class="lede">Ranjith hosts your event, then sings at it. Weddings, birthdays, college days and office functions, in Tamil.</p>
+      <div class="row">
+        <a class="btn" href="#book">Check your date</a>
+        <a class="btn ghost" href="#hear">Hear the voice</a>
+      </div>
+    </div>
+    <div class="swaras" role="group" aria-label="Play five notes">
+      <span>Play the moon</span>
+      <button type="button" data-note="0" aria-label="Sa">ச</button>
+      <button type="button" data-note="1" aria-label="Ri">ரி</button>
+      <button type="button" data-note="2" aria-label="Ga">க</button>
+      <button type="button" data-note="3" aria-label="Pa">ப</button>
+      <button type="button" data-note="4" aria-label="Dha">த</button>
+    </div>
+  </section>
+
+  <section class="evening" aria-label="How the evening goes">
+    <article class="beat" data-scene="1">
+      <div class="copy">
+        <time>6:00 pm</time>
+        <h2 class="rise"><span><i>The welcome</i></span></h2>
+        <p>Guests are still finding seats. Ranjith opens the evening, calls the elders up for the lamp and says every name the way the family says it.</p>
+      </div>
+    </article>
+    <article class="beat" data-scene="2">
+      <div class="copy">
+        <time>7:15 pm</time>
+        <h2 class="rise"><span><i>The song</i></span></h2>
+        <p>The cue cards go down and the same voice starts to sing. No second artist to wait for, no second sound check.</p>
+      </div>
+    </article>
+    <article class="beat" data-scene="3">
+      <div class="copy">
+        <time>8:30 pm</time>
+        <h2 class="rise"><span><i>The crowd joins in</i></span></h2>
+        <p>Song requests, family games, prizes and speeches, with someone at the mic who can fill any gap in the programme.</p>
+      </div>
+    </article>
+    <article class="beat" data-scene="4">
+      <div class="copy">
+        <time>10:00 pm</time>
+        <h2 class="rise"><span><i>The last song</i></span></h2>
+        <p>Thank-yous, dinner call, one more request. Then the moon has the stage to itself.</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="hear" id="hear" data-scene="5">
+    <h2>Hear Ranjith before you book</h2>
+    <p class="lede">Three reels in Ranjith's own voice, straight from Instagram. Press play and turn the sound on.</p>
+    <div class="reels">
+      <figure>
+        <div class="reel"><iframe loading="lazy" scrolling="no" title="Ranjith singing Siddu Siduu, Instagram reel" src="https://www.instagram.com/reel/DMlPC5VBHHZ/embed/" allow="encrypted-media; fullscreen"></iframe></div>
+        <figcaption><q lang="en">Next super singer contestant ready</q><span>Comment on this reel, the most played of the three</span></figcaption>
+      </figure>
+      <figure>
+        <div class="reel"><iframe loading="lazy" scrolling="no" title="Ranjith singing Kattukulle, Instagram reel" src="https://www.instagram.com/reel/Dg5KlMlgCDj/embed/" allow="encrypted-media; fullscreen"></iframe></div>
+        <figcaption><q lang="en">voice perfect</q><span>Comment on this reel, a Yuvan favourite</span></figcaption>
+      </figure>
+      <figure>
+        <div class="reel wide"><iframe loading="lazy" scrolling="no" title="Ranjith singing on a terrace, Instagram reel" src="https://www.instagram.com/reel/DLe8tQlJYyy/embed/" allow="encrypted-media; fullscreen"></iframe></div>
+        <figcaption><b>Terrace, phone, no stage</b><span>The earliest of the three</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="offers" id="offers" data-scene="6">
+    <h2>Book the evening, or just the part you need</h2>
+    <div class="lead-offer">
+      <div>
+        <h3>Host and sing</h3>
+        <p>Ranjith runs the programme from welcome to thank-you and sings between the segments. One person to brief, one person to call.</p>
+      </div>
+      <div class="ask"><b data-price="both">Ask for a quote</b><a class="btn dark" href="#book" data-pick="Host and sing">Book both</a></div>
+    </div>
+    <ul class="offer-list">
+      <li><h3>Host only</h3><p>Welcome, introductions, games, announcements and speeches kept to time.</p><b data-price="host">Ask for a quote</b><a href="#book" data-pick="Host only">Book a host</a></li>
+      <li><h3>Sing only</h3><p>A set of Tamil songs picked with you, from Ilaiyaraaja to Yuvan.</p><b data-price="sing">Ask for a quote</b><a href="#book" data-pick="Sing only">Book a singer</a></li>
+      <li><h3>A song by voice note</h3><p>Can't be there? Ranjith records a birthday or anniversary song with their name in the message.</p><b data-price="song">Ask for a quote</b><a href="#book" data-pick="Song by voice note">Order a song</a></li>
+    </ul>
+  </section>
+
+  <section class="book" id="book" data-scene="7">
+    <form id="form">
+      <h2>Put your name in the lights</h2>
+      <p class="hint">Type it and watch the sky. The moon turns to match your date.</p>
+      <div class="fields">
+        <label class="wide-field">Your name, or both names<input name="who" maxlength="40" autocomplete="off" placeholder="Priya &amp; Arun"></label>
+        <label>Event date<input type="date" name="date" required></label>
+        <label>Town<input name="town" autocomplete="address-level2" placeholder="Salem"></label>
+        <label>Occasion
+          <select name="occasion"><option>Wedding or reception</option><option>Birthday</option><option>College event</option><option>Office function</option><option>Temple or village festival</option><option>Something else</option></select>
+        </label>
+      </div>
+      <p class="phase" id="phase" aria-live="polite"></p>
+      <fieldset>
+        <legend>I need Ranjith to</legend>
+        <label><input type="radio" name="need" value="Host and sing" checked><span>Host and sing</span></label>
+        <label><input type="radio" name="need" value="Host only"><span>Host only</span></label>
+        <label><input type="radio" name="need" value="Sing only"><span>Sing only</span></label>
+        <label><input type="radio" name="need" value="Song by voice note"><span>Send a song</span></label>
+      </fieldset>
+      <label class="msg">Your message<textarea id="msg" rows="4" readonly></textarea></label>
+      <button class="btn" type="submit" id="send">Copy message and open Instagram</button>
+      <p class="note" id="note" role="status">Instagram opens a chat with Ranjith. Paste the message and send it.</p>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <p><span lang="ta" class="ta">மதி</span> <i>mathi</i>, the moon.</p>
+  <a id="ig" href="https://www.instagram.com/ranjith_mathi71/" rel="noopener" target="_blank">@ranjith_mathi71 on Instagram</a>
+</footer>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
